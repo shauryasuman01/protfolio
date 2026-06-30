@@ -163,6 +163,34 @@ function initMagneticBtns() {
   });
 }
 
+/* ── Package Tabs ───────────────────────────────────────────── */
+const pkgTabs   = document.querySelectorAll('.pkg-tab');
+const pkgPanels = document.querySelectorAll('.pkg-panel');
+
+pkgTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    pkgTabs.forEach(t => t.classList.remove('active'));
+    pkgPanels.forEach(p => p.classList.remove('active'));
+    tab.classList.add('active');
+    document.querySelector(`.pkg-panel[data-panel="${tab.dataset.tab}"]`).classList.add('active');
+    // re-trigger reveal for newly visible cards
+    document.querySelectorAll('.pkg-panel.active .reveal-card').forEach((el, i) => {
+      el.style.transitionDelay = `${i * 0.1}s`;
+      el.classList.remove('revealed');
+      setTimeout(() => el.classList.add('revealed'), 30);
+    });
+  });
+});
+
+/* ── Touch flip on package cards ───────────────────────────── */
+document.querySelectorAll('.pkg-card').forEach(card => {
+  card.addEventListener('click', () => {
+    if (window.innerWidth <= 768) {
+      card.classList.toggle('flipped');
+    }
+  });
+});
+
 /* ── Portfolio Filter ───────────────────────────────────────── */
 const filterBtns = document.querySelectorAll('.filter-btn');
 const gridItems  = document.querySelectorAll('.grid-item');
