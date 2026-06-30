@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Camera Angles Production | Wedding Films & Photography</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════ LOADER ═══════════════════════════════ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">
+        <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="60" cy="60" r="55" fill="none" stroke="#c9a84c" stroke-width="1" stroke-dasharray="345" stroke-dashoffset="345" class="loader-ring"/>
+          <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#c9a84c" font-family="Cormorant Garamond" font-size="12" font-weight="300" letter-spacing="2">CA</text>
+        </svg>
+      </div>
+      <p class="loader-text">Camera Angles Production</p>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════ NAV ═══════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">
+      <span class="logo-ca">CA</span>
+      <span class="logo-full">Camera Angles</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#testimonials">Stories</a></li>
+      <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#work" onclick="closeMobile()">Work</a></li>
+      <li><a href="#services" onclick="closeMobile()">Services</a></li>
+      <li><a href="#about" onclick="closeMobile()">About</a></li>
+      <li><a href="#testimonials" onclick="closeMobile()">Stories</a></li>
+      <li><a href="#contact" onclick="closeMobile()">Get in Touch</a></li>
+    </ul>
+  </div>
+
+  <!-- ═══════════════════════════════ HERO ════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1600&q=80')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=80')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=1600&q=80')"></div>
+      <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1600&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-bokeh" id="heroBokeh"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Lucknow · Delhi · India</p>
+      <h1 class="hero-title reveal-up">
+        <span>Capturing</span>
+        <em>Emotions,</em>
+        <span>Creating Memories</span>
+      </h1>
+      <p class="hero-sub reveal-up">Wedding Photography &amp; Cinematic Films</p>
+      <div class="hero-tags reveal-up">
+        <span>Luxury</span>
+        <span class="dot">•</span>
+        <span>Elegant</span>
+        <span class="dot">•</span>
+        <span>Timeless</span>
+      </div>
+      <div class="hero-actions reveal-up">
+        <a href="#work" class="btn-primary">View Our Work</a>
+        <a href="#contact" class="btn-ghost">Book a Session</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+    <div class="hero-dots">
+      <button class="dot-btn active" data-slide="0"></button>
+      <button class="dot-btn" data-slide="1"></button>
+      <button class="dot-btn" data-slide="2"></button>
+      <button class="dot-btn" data-slide="3"></button>
+    </div>
+    <div class="hero-stat-strip">
+      <div class="stat"><span class="stat-n">142</span><span class="stat-l">Projects</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><span class="stat-n">14.4K</span><span class="stat-l">Followers</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><span class="stat-n">7+</span><span class="stat-l">Years</span></div>
+      <div class="stat-sep"></div>
+      <div class="stat"><span class="stat-n">500+</span><span class="stat-l">Happy Couples</span></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ REEL SECTION ═════════════════════════ -->
+  <section id="reel" class="section-reel">
+    <div class="reel-container">
+      <div class="section-label reveal-left">Signature Reel</div>
+      <h2 class="reel-heading reveal-up">Every frame <em>tells a story</em></h2>
+      <p class="reel-desc reveal-up">Our cinematic films weave together stolen glances, joyful tears, and golden moments into a timeless narrative you'll relive forever.</p>
+      <div class="reel-frame reveal-up">
+        <div class="reel-play-btn" id="reelPlay">
+          <div class="play-icon">
+            <svg viewBox="0 0 24 24" fill="none"><polygon points="5,3 19,12 5,21" fill="#0a0a0a"/></svg>
+          </div>
+          <div class="play-ring"></div>
+        <div class="play-ring2"></div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" alt="Wedding film thumbnail" />
+        <div class="reel-overlay"></div>
+        <div class="film-strip top"></div>
+        <div class="film-strip bottom"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Modal -->
+  <div id="videoModal" class="modal-overlay">
+    <div class="modal-inner">
+      <button class="modal-close" id="modalClose">&#x2715;</button>
+      <div class="video-placeholder">
+        <div class="vp-icon">
+          <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="40" r="38" stroke="#c9a84c" stroke-width="1.5"/>
+            <polygon points="30,22 60,40 30,58" fill="#c9a84c"/>
+          </svg>
+        </div>
+        <p>Your Wedding Film Would Play Here</p>
+        <span>We'll embed your actual highlight reel video</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════ SERVICES ══════════════════════════════ -->
+  <section id="services" class="section-services">
+    <div class="container">
+      <div class="section-label reveal-left">What We Offer</div>
+      <h2 class="section-title reveal-up">Our <em>Services</em></h2>
+      <div class="services-grid">
+        <div class="service-card reveal-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="10" stroke="#c9a84c" stroke-width="1.5"/><circle cx="24" cy="24" r="20" stroke="#c9a84c" stroke-width="1" stroke-dasharray="4 3"/><line x1="24" y1="4" x2="24" y2="10" stroke="#c9a84c" stroke-width="1.5"/><line x1="24" y1="38" x2="24" y2="44" stroke="#c9a84c" stroke-width="1.5"/><line x1="4" y1="24" x2="10" y2="24" stroke="#c9a84c" stroke-width="1.5"/><line x1="38" y1="24" x2="44" y2="24" stroke="#c9a84c" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Wedding Photography</h3>
+          <p>Candid and traditional photography that captures the raw emotions, the stolen glances, and the joyful chaos of your most precious day.</p>
+          <ul class="service-features">
+            <li>Full-day coverage</li>
+            <li>Candid & portrait sessions</li>
+            <li>High-resolution gallery</li>
+            <li>Professional editing</li>
+          </ul>
+          <a href="#contact" class="service-link">Enquire <span>→</span></a>
+        </div>
+        <div class="service-card reveal-card featured-service">
+          <div class="featured-badge">Most Popular</div>
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="12" width="32" height="24" rx="2" stroke="#c9a84c" stroke-width="1.5"/><polygon points="38,18 44,14 44,34 38,30" fill="none" stroke="#c9a84c" stroke-width="1.5"/><circle cx="20" cy="24" r="5" stroke="#0a0a0a" stroke-width="1.5" fill="none"/><polygon points="18,21 24,24 18,27" fill="#c9a84c"/></svg>
+          </div>
+          <h3>Cinematic Wedding Films</h3>
+          <p>Hollywood-grade wedding films that transform your day into a breathtaking cinematic experience — scored with music that moves the soul.</p>
+          <ul class="service-features">
+            <li>Cinematic highlight reel</li>
+            <li>Full ceremony cut</li>
+            <li>Drone aerial footage</li>
+            <li>4K Ultra HD delivery</li>
+          </ul>
+          <a href="#contact" class="service-link">Enquire <span>→</span></a>
+        </div>
+        <div class="service-card reveal-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6 L40 16 L40 32 L24 42 L8 32 L8 16 Z" stroke="#c9a84c" stroke-width="1.5" fill="none"/><circle cx="24" cy="24" r="6" stroke="#c9a84c" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Pre-Wedding Shoots</h3>
+          <p>Artistic and romantic pre-wedding sessions at curated locations — from heritage palaces to lush gardens and urban backdrops.</p>
+          <ul class="service-features">
+            <li>Location scouting</li>
+            <li>Concept & styling guidance</li>
+            <li>Golden hour sessions</li>
+            <li>Album design included</li>
+          </ul>
+          <a href="#contact" class="service-link">Enquire <span>→</span></a>
+        </div>
+        <div class="service-card reveal-card">
+          <div class="service-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 36 L16 20 L24 28 L32 14 L40 36 Z" stroke="#c9a84c" stroke-width="1.5" fill="none"/><circle cx="34" cy="14" r="4" stroke="#c9a84c" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Event Coverage</h3>
+          <p>Mehendi, sangeet, haldi, engagement — we cover every celebration with the same passion and attention to detail as the wedding day itself.</p>
+          <ul class="service-features">
+            <li>All pre-wedding functions</li>
+            <li>Reception coverage</li>
+            <li>Same-day edits available</li>
+            <li>Social media reels</li>
+          </ul>
+          <a href="#contact" class="service-link">Enquire <span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PORTFOLIO GRID ═══════════════════════ -->
+  <section id="work" class="section-work">
+    <div class="container">
+      <div class="section-label reveal-left">Portfolio</div>
+      <h2 class="section-title reveal-up">Frames We <em>Live For</em></h2>
+      <div class="filter-bar reveal-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="wedding">Weddings</button>
+        <button class="filter-btn" data-filter="prewedding">Pre-Wedding</button>
+        <button class="filter-btn" data-filter="event">Events</button>
+      </div>
+    </div>
+    <div class="portfolio-grid">
+      <div class="grid-item large" data-cat="wedding">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&q=80" alt="Wedding" loading="lazy"/>
+        <div class="grid-overlay">
+          <span class="grid-tag">Wedding</span>
+          <p>Priya &amp; Arjun</p>
+        </div>
+      </div>
+      <div class="grid-item" data-cat="prewedding">
+        <img src="https://images.unsplash.com/photo-1537907510278-56d74b7edb3a?w=600&q=80" alt="Pre Wedding" loading="lazy"/>
+        <div class="grid-overlay">
+          <span class="grid-tag">Pre-Wedding</span>
+          <p>Neha &amp; Rahul</p>
+        </div>
+      </div>
+      <div class="grid-item" data-cat="event">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=600&q=80" alt="Event" loading="lazy"/>
+        <div class="grid-overlay">
+          <span class="grid-tag">Sangeet</span>
+          <p>Ananya's Sangeet</p>
+        </div>
+      </div>
+      <div class="grid-item" data-cat="wedding">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=600&q=80" alt="Wedding" loading="lazy"/>
+        <div class="grid-overlay">
+          <span class="grid-tag">Wedding</span>
+          <p>Kavya &amp; Dev</p>
+        </div>
+      </div>
+      <div class="grid-item tall" data-cat="prewedding">
+        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Pre Wedding" loading="lazy"/>
+        <div class="grid-overlay">
+          <span class="grid-tag">Pre-Wedding</span>
+          <p>Riya &amp; Sameer</p>
+        </div>
+      </div>
+      <div class="grid-item" data-cat="wedding">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&q=80" alt="Wedding" loading="lazy"/>
+        <div class="grid-overlay">
+          <span class="grid-tag">Wedding Film</span>
+          <p>Ishita &amp; Kabir</p>
+        </div>
+      </div>
+      <div class="grid-item" data-cat="event">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&q=80" alt="Event" loading="lazy"/>
+        <div class="grid-overlay">
+          <span class="grid-tag">Haldi</span>
+          <p>Meera's Haldi</p>
+        </div>
+      </div>
+      <div class="grid-item large" data-cat="prewedding">
+        <img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=800&q=80" alt="Pre Wedding" loading="lazy"/>
+        <div class="grid-overlay">
+          <span class="grid-tag">Pre-Wedding</span>
+          <p>Pooja &amp; Vikram</p>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="text-align:center;margin-top:3rem">
+      <a href="#contact" class="btn-primary reveal-up">Book Your Session</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ PROCESS ══════════════════════════════ -->
+  <section id="process" class="section-process">
+    <div class="container">
+      <div class="section-label reveal-left">How It Works</div>
+      <h2 class="section-title reveal-up">Our <em>Process</em></h2>
+      <div class="process-timeline">
+        <div class="process-step reveal-card">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h4>Consultation</h4>
+            <p>We begin with a heartfelt conversation to understand your vision, style, and the story you want told.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step reveal-card">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h4>Planning</h4>
+            <p>We craft a detailed shot-list, scout locations, and coordinate with your venue and vendors seamlessly.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step reveal-card">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h4>The Day</h4>
+            <p>On your day, we become invisible — capturing every tear, laugh, and glance without interrupting the magic.</p>
+          </div>
+        </div>
+        <div class="process-connector"></div>
+        <div class="process-step reveal-card">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h4>Delivery</h4>
+            <p>Within weeks, you receive a beautifully edited gallery and film — yours to treasure for a lifetime.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ ABOUT ════════════════════════════════ -->
+  <section id="about" class="section-about">
+    <div class="about-split">
+      <div class="about-images reveal-left">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?w=600&q=80" alt="Photographer at work" />
+        </div>
+        <div class="about-img-accent">
+          <img src="https://images.unsplash.com/photo-1473649085228-583485e6e4d7?w=400&q=80" alt="Camera detail" />
+        </div>
+        <div class="about-years-badge">
+          <span class="badge-num">7+</span>
+          <span class="badge-text">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <div class="section-label">Our Story</div>
+        <h2 class="section-title">More Than <em>Photographers.</em><br/>We're Storytellers.</h2>
+        <p>Camera Angles Production was born from a deep love for authentic emotion. Based in Lucknow and Delhi, we have spent over 7 years documenting India's most beautiful weddings — from intimate gatherings to grand royal affairs.</p>
+        <p>We believe every couple deserves a film that makes them feel the rush of that day again — every single time they watch it. That belief drives every frame we capture.</p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <span class="pillar-icon">✦</span>
+            <div>
+              <strong>Luxury Aesthetic</strong>
+              <p>Every frame composed with an eye for beauty and light</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">✦</span>
+            <div>
+              <strong>Elegant Storytelling</strong>
+              <p>Films that feel like art, not just documentation</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-icon">✦</span>
+            <div>
+              <strong>Timeless Quality</strong>
+              <p>Editing that stands the test of decades</p>
+            </div>
+          </div>
+        </div>
+        <a href="#contact" class="btn-primary">Work With Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ TESTIMONIALS ══════════════════════════ -->
+  <section id="testimonials" class="section-testimonials">
+    <div class="container">
+      <div class="section-label reveal-left">Client Stories</div>
+      <h2 class="section-title reveal-up">Words That <em>Mean Everything</em></h2>
+      <div class="testimonials-track" id="testimonialsTrack">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Camera Angles didn't just cover our wedding — they made us feel like the lead characters of a film. Every time we watch our highlight reel, we cry happy tears. Worth every penny and more."</blockquote>
+          <div class="client-info">
+            <div class="client-avatar" style="background:linear-gradient(135deg,#c9a84c,#8b6914)">P</div>
+            <div>
+              <strong>Priya Sharma</strong>
+              <span>Bride · Lucknow Wedding, 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"The team is incredibly professional and patient. They understood our vision immediately and delivered a cinematic film beyond our wildest expectations. Our families are obsessed with the album."</blockquote>
+          <div class="client-info">
+            <div class="client-avatar" style="background:linear-gradient(135deg,#c9a84c,#8b6914)">R</div>
+            <div>
+              <strong>Rahul &amp; Neha Gupta</strong>
+              <span>Couple · Delhi Wedding, 2024</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"I was nervous about choosing a videographer but Camera Angles made the entire process so smooth. The pre-wedding shoot was magical and the wedding film is literally a masterpiece."</blockquote>
+          <div class="client-info">
+            <div class="client-avatar" style="background:linear-gradient(135deg,#c9a84c,#8b6914)">A</div>
+            <div>
+              <strong>Ananya Singh</strong>
+              <span>Bride · Lucknow Wedding, 2023</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Five stars aren't enough. The drone shots, the editing, the music selection — everything was perfect. Booked them again for my sister's wedding. Can't imagine trusting anyone else."</blockquote>
+          <div class="client-info">
+            <div class="client-avatar" style="background:linear-gradient(135deg,#c9a84c,#8b6914)">K</div>
+            <div>
+              <strong>Kavya Malhotra</strong>
+              <span>Bride · Delhi Wedding, 2025</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-nav">
+        <button class="t-prev" id="tPrev">←</button>
+        <div class="t-dots">
+          <button class="t-dot active"></button>
+          <button class="t-dot"></button>
+          <button class="t-dot"></button>
+          <button class="t-dot"></button>
+        </div>
+        <button class="t-next" id="tNext">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ INSTAGRAM STRIP ═══════════════════════ -->
+  <section class="section-insta">
+    <div class="insta-header reveal-up">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#c9a84c" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="#c9a84c" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="#c9a84c"/></svg>
+      <span>@cameraanglesproduction</span>
+    </div>
+    <div class="insta-grid">
+      <div class="insta-item reveal-card"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=400&q=80" alt="instagram"/><div class="insta-hover"><svg viewBox="0 0 24 24" fill="white" width="24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg></div></div>
+      <div class="insta-item reveal-card"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=400&q=80" alt="instagram"/><div class="insta-hover"><svg viewBox="0 0 24 24" fill="white" width="24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg></div></div>
+      <div class="insta-item reveal-card"><img src="https://images.unsplash.com/photo-1537907510278-56d74b7edb3a?w=400&q=80" alt="instagram"/><div class="insta-hover"><svg viewBox="0 0 24 24" fill="white" width="24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg></div></div>
+      <div class="insta-item reveal-card"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=400&q=80" alt="instagram"/><div class="insta-hover"><svg viewBox="0 0 24 24" fill="white" width="24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg></div></div>
+      <div class="insta-item reveal-card"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=400&q=80" alt="instagram"/><div class="insta-hover"><svg viewBox="0 0 24 24" fill="white" width="24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg></div></div>
+      <div class="insta-item reveal-card"><img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=400&q=80" alt="instagram"/><div class="insta-hover"><svg viewBox="0 0 24 24" fill="white" width="24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg></div></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+  <section id="contact" class="section-contact">
+    <div class="contact-split">
+      <div class="contact-info reveal-left">
+        <div class="section-label">Let's Connect</div>
+        <h2 class="section-title">Your Story <em>Begins Here</em></h2>
+        <p>Ready to have your love story told in the most beautiful way possible? Fill in the details and we'll get back to you within 24 hours.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" fill="#c9a84c"/></svg>
+            <span>Lucknow &amp; Delhi, India</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" fill="#c9a84c"/></svg>
+            <span>cameraangles@email.com</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="#c9a84c"/></svg>
+            <span>+91 XXXXX XXXXX</span>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="#c9a84c" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="#c9a84c" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="#c9a84c"/></svg>
+            <span>@cameraanglesproduction</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal-right" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Priya Sharma" required />
+          </div>
+          <div class="form-group">
+            <label>Partner's Name</label>
+            <input type="text" placeholder="Arjun Singh" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 98765 43210" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Wedding Date</label>
+            <input type="date" />
+          </div>
+          <div class="form-group">
+            <label>Wedding City</label>
+            <input type="text" placeholder="Lucknow / Delhi / Other" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Services Interested In</label>
+          <select>
+            <option value="">Select a package</option>
+            <option>Wedding Photography</option>
+            <option>Cinematic Wedding Film</option>
+            <option>Photography + Film (Full Package)</option>
+            <option>Pre-Wedding Shoot</option>
+            <option>Event Coverage</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell Us Your Story</label>
+          <textarea rows="4" placeholder="How did you two meet? What's your dream for the day?"></textarea>
+        </div>
+        <button type="submit" class="btn-primary full-width">Send My Enquiry</button>
+        <div class="form-success" id="formSuccess">
+          <span>✦</span> Thank you! We'll be in touch within 24 hours.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════ FOOTER ════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-ca">CA</span>
+          <div>
+            <strong>Camera Angles Production</strong>
+            <em>Capturing Emotions, Creating Memories ♡</em>
+          </div>
+        </div>
+        <p>Wedding Photography &amp; Cinematic Films<br/>Luxury · Elegant · Timeless<br/>Lucknow | Delhi, India</p>
+      </div>
+      <div class="footer-links-col">
+        <strong>Quick Links</strong>
+        <ul>
+          <li><a href="#work">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#testimonials">Client Stories</a></li>
+          <li><a href="#contact">Book Now</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-col">
+        <strong>Services</strong>
+        <ul>
+          <li>Wedding Photography</li>
+          <li>Cinematic Films</li>
+          <li>Pre-Wedding Shoots</li>
+          <li>Event Coverage</li>
+          <li>Social Media Reels</li>
+        </ul>
+      </div>
+      <div class="footer-social">
+        <strong>Follow Our Journey</strong>
+        <a href="https://www.instagram.com/cameraanglesproduction" target="_blank" class="social-link">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+          Instagram
+        </a>
+        <p class="footer-insta-stat">14.4K Followers · 142 Posts</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Camera Angles Production. All rights reserved. Made with ♡ for beautiful love stories.</p>
+    </div>
+  </footer>
+
+  <!-- Floating book button -->
+  <a href="#contact" class="floating-cta" id="floatingCta">Book Now</a>
+
+  <!-- Cursor -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
